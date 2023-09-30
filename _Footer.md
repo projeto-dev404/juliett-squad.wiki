@@ -15,7 +15,7 @@
       <a href="https://github.com/gabrielmoisesa">
         <img src="https://github.com/gabrielmoisesa.png?size=100" width="100px;" alt="Gabriel Moises"/><br>
         <sub>
-          <b>Fuzzy Bot</b>
+          <b>Gabriel Moises</b>
         </sub>
       </a>
     </td>
@@ -23,7 +23,7 @@
       <a href="https://github.com/JksFuzzyBot">
         <img src="https://github.com/JksFuzzyBot.png?size=100" width="100px;" alt="Fuzzy Bot"/><br>
         <sub>
-          <b>Gabriel Moises</b>
+          <b>Fuzzy Bot</b>
         </sub>
       </a>
     </td>

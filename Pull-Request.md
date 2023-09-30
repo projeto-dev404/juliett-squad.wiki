@@ -1,0 +1,1 @@
+Regras ao abrir um PR:

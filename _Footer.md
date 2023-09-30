@@ -19,5 +19,13 @@
         </sub>
       </a>
     </td>
+    <td align="center">
+      <a href="https://github.com/JksFuzzyBot">
+        <img src="https://github.com/JksFuzzyBot.png?size=100" width="100px;" alt="Fuzzy Bot"/><br>
+        <sub>
+          <b>Gabriel Moises</b>
+        </sub>
+      </a>
+    </td>
   </tr>
 </table>

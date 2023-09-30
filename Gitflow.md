@@ -1,0 +1,1 @@
+Este documento serve para registrar o padrão adotado para o projeto do nosso fluxo de git. 

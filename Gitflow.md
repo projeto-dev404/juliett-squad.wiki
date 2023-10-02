@@ -4,6 +4,8 @@ O Gitflow é um modelo de fluxo de trabalho (workflow) para o controle de versã
 
 Os principais ramos no Gitflow incluem:
 
+![image](https://github.com/projeto-dev404/juliett-squad/assets/80720221/61eee7d4-f939-4628-801c-5a3995d2fda1)
+
 Branch Principal (Master): Este ramo representa a versão de produção do software. Todas as versões estáveis e testadas são mescladas neste ramo. Normalmente, os commits diretos neste ramo são feitos apenas por meio de merges provenientes do ramo de desenvolvimento ou de versões específicas.
 
 Branch de Desenvolvimento (Develop): Este é o ramo principal para a integração contínua. Novas funcionalidades e correções de bugs são desenvolvidas neste ramo. Sempre que uma funcionalidade está completa e pronta para ser testada, ela é mesclada de volta para o ramo de desenvolvimento.

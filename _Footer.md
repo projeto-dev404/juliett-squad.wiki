@@ -27,5 +27,13 @@
         </sub>
       </a>
     </td>
+    <td align="center">
+      <a href="https://github.com/weescoelho">
+        <img src="https://github.com/weescoelho.png?size=100" width="100px;" alt="Fuzzy Bot"/><br>
+        <sub>
+          <b>Weslley Coelho</b>
+        </sub>
+      </a>
+    </td>
   </tr>
 </table>
